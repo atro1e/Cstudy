@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-8-7",
+  "pid": 2025,
+  "title": "使用函数逆序输出数组",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "5\n10 20 30 40 50",
+      "output": "50 40 30 20 10"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "\n给定一个包含 `n` 个整数的数组，请编写函数：\n\n```c\nvoid reverseArray(int a[], int n);\n```\n\n将数组中的元素顺序颠倒。\n\n例如，原数组为 `1 2 3 4 5`，逆序后的数组为 `5 4 3 2 1`。\n\n**要求：**\n\n- 直接修改原数组，不使用额外数组保存逆序结果。\n- 在 `main()` 函数中调用 `reverseArray()` 函数。\n- 调用函数后，按顺序输出修改后的数组。\n\n**数据范围：**\n\n- 1 ≤ n ≤ 1000。\n- -10000 ≤ a_i ≤ 10000。\n",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-8-7",
+  "solutionFile": "HQ-8-7.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

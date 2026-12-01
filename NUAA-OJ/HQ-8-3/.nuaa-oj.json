@@ -40,7 +40,7 @@
   "description": "\n某无人机执行巡航任务时，机载传感器每隔固定时间采集一次飞行高度。\n\n为了保障飞行安全，系统需要检查采集到的高度是否位于规定的安全范围内。\n\n如果高度低于最低安全高度 `L`，或者高于最高安全高度 `R`，则认为该次测量存在异常；位于 `[L, R]` 范围内的高度属于正常数据。\n\n请编写 C 语言程序，通过以下函数统计飞行高度异常的次数。\n\n```c\nint countAbnormal(int height[], int n, int L, int R);\n```\n\n**要求：**\n\n在 `main()` 函数中完成数据输入和结果输出，由 `countAbnormal()` 函数完成异常数量统计。\n\n**数据范围：**\n\n- 1 ≤ n ≤ 1000。\n- 0 ≤ L ≤ R ≤ 10000。\n- 0 ≤ height_i ≤ 20000。\n",
   "codeTemplates": {},
   "url": "https://oj.nuaa.edu.cn/problem/HQ-8-3",
+  "selectedLanguage": "C",
   "solutionFile": "HQ-8-3.c",
-  "language": "C",
-  "selectedLanguage": "C"
+  "language": "C"
 }

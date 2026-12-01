@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-8-1",
+  "pid": 2019,
+  "title": "数组中的有效数据统计",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "6\n12 -3 0 8 -1 5",
+      "output": "4"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "\n某测量系统采集到一组整数，其中非负整数表示有效测量数据，负整数表示无效数据。\n\n请阅读下面的 C 语言程序。程序原本希望通过函数 `countValid()` 统计数组中非负整数的个数，但是代码存在错误。\n\n请找出并修正错误，使程序能够正确统计有效数据的数量。\n\n要求：保留 `countValid()` 函数的定义和调用方式，不得将统计逻辑全部移入 `main()` 函数。\n\n**待改错程序：**\n\n```c\n#include <stdio.h>\n\nint countValid(int a[], int n) {\n    int count = 0;\n    for (int i = 0; i <= n; i++) {\n        if (a[i] > 0) {\n            count++;\n        }\n    }\n    return count;\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    int result = countValid(a, n - 1);\n    printf(\"%d\\n\", result);\n    return 0;\n}\n```\n\n**数据范围：**\n\n- 1 ≤ n ≤ 100。\n- -1000 ≤ a_i ≤ 1000。\n- 数值 0 属于有效数据。\n",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-8-1",
+  "solutionFile": "HQ-8-1.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

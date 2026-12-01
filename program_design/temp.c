@@ -1,64 +1,54 @@
 #include <stdio.h>
-#include <stdlib.h>
 
-typedef struct plane {
-  int rank;
-  int id;
-  int val;
-} plane;
 
-int cmp(const void *a, const void *b);
-void bubble(plane *arr, int size);
+int multi_times(int base_num,int times);
+void USSMissouri(int max_val,int min_val);
+int number_length(int num);
 
-int main() {
-  int size;
-  scanf("%d", &size);
 
-  plane arr[size];
-  for (int i = 0; i < size; i++) {
-    scanf("%d", &arr[i].val);
-    arr[i].id = i;
-  }
+int main()
+{
+  int min_val,max_val;
+  scanf("%d %d",&min_val,&max_val);
 
-  bubble(arr, size);
-
-  for (int i = 0; i < size; i++) {
-    arr[i].rank = i + 1;
-  }
-
-  int min, max;
-
-  max = arr->val;
-  min = arr[size - 1].val;
-
-  qsort(arr, size, sizeof(plane), cmp);
-
-  for (int i = 0; i < size; i++) {
-    printf("%d ", arr[i].rank);
-  }
-  printf("\n");
-
-  printf("%d %d", min, max);
+  USSMissouri(max_val, min_val);
 
   return 0;
 }
 
-void bubble(plane *arr, int size) {
-  int temp;
-  for (int i = 0; i < size - 1; i++) {
-    for (int j = 0; j < size - 1 - i; j++) {
-      if ((*(arr + j)).val > (*(arr + j + 1)).val) {
-        temp = (*(arr + j)).val;
-        (*(arr + j)).val = (*(arr + j + 1)).val;
-        (*(arr + j + 1)).val = temp;
-      }
-    }
+
+int number_length(int num)
+{
+  int length = 0;
+  while (num != 0) {
+    num /= 10;
+    length ++;
   }
+  return length;
 }
 
-int cmp(const void *a, const void *b) {
-  const plane *x = a;
-  const plane *y = b;
+int multi_times(int base_num,int times){  //算basenum的times次方
+  int output = 1;
+  for (int i = 0; i < times; i++) {
+  output = output * base_num;
+  }
+  return output;
+}
 
-  return x->id - y->id; // 显然数据加减都在int范围内
+void USSMissouri(int max_val,int min_val)
+{
+  for(int i = min_val;i <= max_val;i++){
+    int i_ori_val = i;
+    int i_length = number_length(i);
+    int out = 0;
+    for (int j = i_length; j > 0; j--) {
+      int duke_num_val = i_ori_val / multi_times(10, j-1); 
+      out = out + multi_times(duke_num_val, i_length);
+      i_ori_val = i_ori_val %  multi_times(10, j-1); 
+    }
+
+    if (out == i) {
+      printf("%d\n",i);
+    }
+  }
 }

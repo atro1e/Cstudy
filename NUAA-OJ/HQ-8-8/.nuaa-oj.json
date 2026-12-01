@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-8-8",
+  "pid": 2026,
+  "title": "字符串中元音字母统计",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "Aviation2026",
+      "output": "5"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "\n给定一个字符串，请编写函数：\n\n```c\nint countVowels(char s[]);\n```\n\n统计字符串中元音字母的数量。\n\n元音字母包括 `a、e、i、o、u`，以及对应的大写字母 `A、E、I、O、U`。\n\n**要求：**\n\n在 `main()` 函数中输入字符串，通过 `countVowels()` 函数完成统计并输出结果。\n\n**数据范围：**\n\n- 字符串长度为 1～100。\n- 字符串仅由大小写英文字母和数字组成。\n",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-8-8",
+  "solutionFile": "HQ-8-8.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}
