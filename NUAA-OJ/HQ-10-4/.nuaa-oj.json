@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-10-4",
+  "pid": 2041,
+  "title": "试飞记录逆序输出",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "3\n101 25 2\n205 30 5\n309 18 1",
+      "output": "309 18 1\n205 30 5\n101 25 2"
+    },
+    {
+      "input": "1\n1 1 0",
+      "output": "1 1 0"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "某无人机实验室保存了N条试飞记录，每条记录包括任务编号、飞行时长和完成的配送件数。\n\n工作人员希望从最近录入的记录开始查看数据。请按照与输入相反的顺序输出全部记录，每条记录内部各项数据的顺序保持不变。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-10-4",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-10-4.c",
+  "language": "C"
+}

@@ -1,54 +1,55 @@
 #include <stdio.h>
+#include <stdlib.h>
+
+typedef struct pal{
+    char name[15];
+    char date[10];
+    int year;
+    int monthAndDay;
+}pal;
 
 
-int multi_times(int base_num,int times);
-void USSMissouri(int max_val,int min_val);
-int number_length(int num);
-
+int cmp(const void *a,const void *b);
 
 int main()
 {
-  int min_val,max_val;
-  scanf("%d %d",&min_val,&max_val);
+    int numOfPal,numOfSearch;
+    scanf("%d %d",&numOfPal,&numOfSearch);
 
-  USSMissouri(max_val, min_val);
+    pal arr[1001];
 
-  return 0;
-}
-
-
-int number_length(int num)
-{
-  int length = 0;
-  while (num != 0) {
-    num /= 10;
-    length ++;
-  }
-  return length;
-}
-
-int multi_times(int base_num,int times){  //算basenum的times次方
-  int output = 1;
-  for (int i = 0; i < times; i++) {
-  output = output * base_num;
-  }
-  return output;
-}
-
-void USSMissouri(int max_val,int min_val)
-{
-  for(int i = min_val;i <= max_val;i++){
-    int i_ori_val = i;
-    int i_length = number_length(i);
-    int out = 0;
-    for (int j = i_length; j > 0; j--) {
-      int duke_num_val = i_ori_val / multi_times(10, j-1); 
-      out = out + multi_times(duke_num_val, i_length);
-      i_ori_val = i_ori_val %  multi_times(10, j-1); 
+    for (int i = 0; i < numOfPal; i++) {
+        scanf("%s %s",arr[i].name,arr[i].date);
+        arr[i].year = arr[i].date[0] *1000 + arr[i].date[1] *100 + arr[i].date[2] * 10 + arr[i].date[3];
+        arr[i].monthAndDay = arr[i].date[4] *1000 + arr[i].date[5] *100 + arr[i].date[6] * 10 + arr[i].date[7];
     }
 
-    if (out == i) {
-      printf("%d\n",i);
+    for (int i = 0; i < numOfSearch; i++) {
+        int numOfMeet = 0;
+        pal meetArr[1001];
+        int rank;
+        char dateChar[6];
+        scanf("%d %s",&rank,dateChar);
+        int date = dateChar[0]*1000 + dateChar[1] *100 +dateChar[2] *10 +dateChar[3];
+        for (int j = 0; j < numOfPal; j++) {
+            if (arr[j].monthAndDay == date) {
+                meetArr[numOfMeet] = arr[j];
+                numOfMeet ++;
+            }
+        }
+        for (int k = 0; k < numOfMeet; k++) {
+            qsort(meetArr, numOfMeet, sizeof(pal), cmp);
+        }
+        printf("%s\n",meetArr[rank - 1].name);
     }
-  }
+}
+
+int cmp(const void *a,const void *b)
+{
+    pal *numa = (pal *)a;
+    pal *numb = (pal *)b;
+    if (numb ->year == numa->year) {
+      return numb -> monthAndDay - numa-> monthAndDay;
+    } 
+    return numb ->year - numa->year;
 }

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-10-5",
+  "pid": 2042,
+  "title": "校友生日名单查询",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "3 2\nLee 19380220\nJane 19400220\nMary 19990321\n2 0220\n1 0321",
+      "output": "Jane\nMary"
+    },
+    {
+      "input": "5 3\nChen 19950320\nLi 19880320\nWang 19901001\nZhao 19920320\nSun 19851001\n2 0320\n1 1001\n3 0320",
+      "output": "Zhao\nSun\nChen"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "某高校的校友档案系统保存了一批校友的姓名和出生日期。为整理生日祝福名单，工作人员需要查询：在指定月日出生的校友中，年龄第k大的是谁。\n\n现有n名校友的档案和m次查询。每次查询给出一个正整数k和一个表示月日的四位数字s，请输出生日为s的校友中年龄第k大的校友姓名。\n\n所有校友的完整出生日期互不相同。对于同一个生日，出生年份越早，年龄越大。题目保证每次查询均有答案。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-10-5",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-10-5.c",
+  "language": "C"
+}

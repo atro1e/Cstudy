@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-10-2",
+  "pid": 2035,
+  "title": "无人机参数平均值计算",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "3\nspeed 450\npayload 300\nrange 1900",
+      "output": "2650 883"
+    },
+    {
+      "input": "2\na 1\nb 2",
+      "output": "3 1"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "“启直5号”有 n 条性能参数，每条记录包含参数名（不含空格、非空，长度不超过20）和数值（整数）。请计算所有参数数值的总和与平均值（平均值用整数除法，向下取整），并输出。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-10-2",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-10-2.c",
+  "language": "C"
+}

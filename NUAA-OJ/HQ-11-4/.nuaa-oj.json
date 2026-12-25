@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-11-4",
+  "pid": 2069,
+  "title": "清除所有目标值结点",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "8 2\n2 2 1 2 2 3 2 2",
+      "output": "1 3"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "按输入顺序建立一条带头结点的单链表。给定目标值 target，在一次从首元结点到表尾的删除遍历中，删除并释放所有数据值等于 target 的数据结点，保留其他结点的原有相对顺序，最后输出剩余的数据序列。\n要求实际修改链表链接并释放被删除结点；不能只在输出时跳过目标值。删除过程时间复杂度应为 O(n)，辅助空间为 O(1)，不计原链表的存储。建表、输出和程序结束时的整表清理可分别遍历，不计入“一次删除遍历”的次数。头结点不参与数据比较，也不因匹配目标值而删除。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-11-4",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-11-4.c",
+  "language": "C"
+}

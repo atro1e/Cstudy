@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-10-9",
+  "pid": 2048,
+  "title": "计算面积",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "3 4",
+      "output": "12"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "定义一个长方体的结构体（包含长 length 和宽 width），从键盘输入长和宽，计算并输出它的面积。以下代码有错，请纠正。\n```c\n#include <stdio.h>\nstruct Rectangle {\n    int length;\n    int width;\n};\nint main() {\n    Rectangle r;                 \n    scanf(\"%d %d\", r.length, r.width); \n    printf(\"%d\\n\", r.length * r.width);\n    return 0;\n}\n```\n长和宽均为整数，满足：1 <= length <= 1000 且 1 <= width <= 1000",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-10-9",
+  "solutionFile": "HQ-10-9.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

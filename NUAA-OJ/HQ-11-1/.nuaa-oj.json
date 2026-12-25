@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-11-1",
+  "pid": 2068,
+  "title": "链表统计与空表处理",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "5\n7 1 7 -3 7",
+      "output": "19 7"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "给定一个单链表中各数据结点的值，按输入顺序建立链表。请遍历链表，求所有数据值的总和与最大值。链表不包含数据结点时，按输出格式输出空表标记。头结点若存在，不参与统计。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-11-1",
+  "solutionFile": "HQ-11-1.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

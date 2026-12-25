@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-9-9",
+  "pid": 2082,
+  "title": "飞行试验马赫数二分查找",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "5\n0.80 0.95 1.20 1.20 2.00\n3\n1.20 0.95 3.00",
+      "output": "3\n2\n-1\n"
+    },
+    {
+      "input": "3\n1.00 2.00 2.00\n2\n2.00 1.00",
+      "output": "2\n1\n"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "改错题：飞行试验马赫数二分查找\n某飞行试验中，试飞院记录了 N 个试验架次的最大马赫数（实数，最多两位小数，可重复），并且数据已经按从小到大排好序（无需再排序）。为快速检索某马赫数是否被飞过，程序需要做 M 次查询，每次给出目标马赫数 q，用二分查找判断是否存在；若存在输出其第一次出现的下标（从 1 开始），否则输出 -1。\n要求二分查找必须用指针实现（形参为 double *，内部用指针算术 *(a + mid) 访问元素）。\n下面给出某位同学编写的程序，其中存在若干处错误（含指针使用错误、逻辑错误、边界错误、浮点比较错误等）。请将程序修改正确。\n\n【待改错程序】\n#include <stdio.h>\n#define MAXN 1005\n\n```c\n\n/* 二分查找 q 首次出现的下标（0-based），不存在返回 -1\n   要求：用指针形参和指针算术访问元素 */\nint binarySearch(double *a, int n, double q) {\n    int left = 0, right = n - 1;\n    while (left <= right) {\n        int mid = (left + right) / 2;\n        if (*(a + mid) == q) {                         \n            return mid;                                \n        } else if (*(a + mid) < q) {\n            left = mid;                                   \n        } else {\n            right = mid;                                   \n        }\n    }\n    return -1;\n}\n\nint main( ) {\n    int N;\n    double a[MAXN];\n    scanf(\"%d\", &N);\n    for (int i = 0; i < N; i++) {\n        scanf(\"%lf\", &a[i]);\n    }\n\n    /* 数据已有序，无需排序 */\n    int M;\n    scanf(\"%d\", &M);\n    for (int k = 0; k < M; k++) {\n        double q;\n        scanf(\"%lf\", &q);\n        int idx = binarySearch(*a, N, q);               \n        printf(\"%d\\n\", idx);                           \n    }\n    return 0;\n}\n```",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-9-9",
+  "solutionFile": "HQ-9-9.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

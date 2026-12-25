@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-8-4",
+  "pid": 2022,
+  "title": "火箭发动机传感器数据比对",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "5 10\n100 200 300 400 500\n105 215 280 410 530",
+      "output": "3 30"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "\n在火箭发动机地面试验中，为了验证传感器工作是否正常，试验人员通常将实际测量数据与预期数据进行比较。\n\n某发动机具有 `n` 个测量通道，各通道均对应一个预期测量值和一个实际测量值。\n\n当两者差值的绝对值**严格大于**允许误差 `T` 时，认为该通道存在异常。\n\n请编写 C 语言程序，分别定义以下两个函数：\n\n```c\nint countError(int expected[], int actual[], int n, int T);\n\nint maxDifference(int expected[], int actual[], int n);\n```\n\n其中：\n\n- `countError()` 用于统计异常通道数量。\n- `maxDifference()` 用于计算所有通道中最大的绝对误差。\n\n**要求：**\n\n在 `main()` 函数中读取两组数据，调用上述两个函数完成统计并输出结果。\n\n**数据范围：**\n\n- 1 ≤ n ≤ 1000。\n- 0 ≤ T ≤ 10000。\n- -100000 ≤ expected_i, actual_i ≤ 100000。\n",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-8-4",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-8-4.c",
+  "language": "C"
+}

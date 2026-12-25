@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-9-8",
+  "pid": 2080,
+  "title": "舰船AIS呼号规范校验与统计",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "1\nB123",
+      "output": "1\nB123\nB123\n"
+    },
+    {
+      "input": "1\nB1234567",
+      "output": "0\nNot Found"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "舰船AIS呼号规范校验与统计\nVTS系统接收舰船AIS呼号。规范：由字母数字组成、长度4~7、首字符必须为字母。系统需校验一批呼号，统计合法数，输出合法呼号的大写形式，并统计以B/b开头的合法呼号。\n【要求】（核心功能必须用函数完成）\n1、int isValidCallSign(const char \\*str);\n/* 用字符指针判定呼号合法：长度4~7、首字母、其余字母或数字。合法返回1，不合法返回0 \\*/\n2、char \\* toUpperCopy(const char \\*src, char \\*dst);\n/* 将字符串 src 转大写写入 dst开始的字符数组（用字符指针遍历），返回dst \\*/\n3、int startsWithB(const char \\*str);\n/* 判断呼号是否以B/b开头（用字符指针），是返回1，否返回0 \\*/",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-9-8",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-9-8.c",
+  "language": "C"
+}

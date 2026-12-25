@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-10-1",
+  "pid": 2034,
+  "title": "无人机参数极值查询",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "3\nspeed 450\npayload 300\nrange 1900",
+      "output": "range"
+    },
+    {
+      "input": "2\nspeed 450\nrange 300",
+      "output": "speed"
+    }
+  ],
+  "allowedLanguages": [
+    "C",
+    "C With O2",
+    "C++",
+    "C++ With O2",
+    "C++ 17",
+    "C++ 17 With O2",
+    "C++ 20",
+    "C++ 20 With O2",
+    "Java",
+    "Python3",
+    "Python2",
+    "Golang",
+    "C#",
+    "PHP",
+    "PyPy2",
+    "PyPy3",
+    "JavaScript Node",
+    "JavaScript V8",
+    "Ruby",
+    "Rust"
+  ],
+  "description": "“启直5号”有 n 条性能参数，每条记录包含参数名（不含空格、非空，长度不超过20）和数值（整数）。请找出数值最大的那条记录，输出它的参数名。保证参数名互不相同，数值互不相同（最大值唯一）。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-10-1",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-10-1.c",
+  "language": "C"
+}

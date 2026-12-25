@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-9-7",
+  "pid": 2079,
+  "title": "航空发动机试车数据峰值检测",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "2\n50.00 60.00",
+      "output": "1\n2\n60.00\n60.00\n"
+    },
+    {
+      "input": "5\n5.00 1.00 5.00 1.00 5.00",
+      "output": "3\n1 3 5\n5.00 5.00 5.00\n5.00\n"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "航空发动机试车数据峰值检测\n某航空发动机试车台采集了发动机试车过程中每秒的推力值（kN）。工程师需从数据中找出所有峰值点（峰值：该点严格大于左右相邻点；端点若大于唯一相邻点也算峰值），统计峰值个数、位置（从1开始）、大小及平均值。单个数据算峰值。\n\n【要求】（核心功能必须用函数完成）：\n1、int isPeak(const double \\*array, int n, int i);\n/* 判断下标 i 的元素是否为峰值，是返回1，否则返回0 \\*/\n2、int findPeaks(const double \\*array, int n, int \\*pos, double \\*val);\n/* 找出所有峰值：pos[]存位置(1开始)，val[]存峰值，返回峰值个数；内部用指针遍历 \\*/\n3、double peakAverage(const double \\*val, int cnt);\n/* 求峰值平均值；用指针遍历 val 数组，cnt=0 时返回 0.0 */\n",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-9-7",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-9-7.c",
+  "language": "C"
+}

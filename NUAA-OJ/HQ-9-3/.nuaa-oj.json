@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-9-3",
+  "pid": 2085,
+  "title": "通信基站信号标签排序2",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "5\nn78\nb03\na12\nn78\nc45",
+      "output": "a12\nb03\nc45\nn78\nn78"
+    },
+    {
+      "input": "10\nn78\nb03\na12\nn78\nc45\na12\nz99\nb03\nm01\nk56",
+      "output": "a12\na12\nb03\nb03\nc45\nk56\nm01\nn78\nn78\nz99"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "某通信运维中心采集了 n 个基站信号标签（每个标签是一个不含空格的字符串，如频段标识、小区编号、运营商代码等）。为便于比对与巡检，需要将这n个标签按字典序升序排序后输出。数据以指针数组组织和访问，排序函数必须使用所给原型 void sort(char **s, int n) ，s 为二级指针，n 为字符串个数。函数实现过程可以调用strcmp函数。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-9-3",
+  "solutionFile": "HQ-9-3.c",
+  "language": "C",
+  "selectedLanguage": "C"
+}

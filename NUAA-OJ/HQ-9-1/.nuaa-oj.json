@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-9-1",
+  "pid": 2083,
+  "title": "网络日志中子串出现次数统计",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "loginlogin / login",
+      "output": "2"
+    },
+    {
+      "input": "admin.php / admin",
+      "output": "1"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "某网络运维系统需要分析服务器访问日志。日志中每条记录是一个不含空格的字符串（如 URL 路径、用户代理标识等）。运维人员需要统计某个特征子串（如 \"admin\"、\"login\"、\"../\" 等）在日志字符串中出现的次数，用于安全审计与流量分析。例如，检测路径穿越攻击特征 \"../\" 在日志 \"a/../b/../c\" 中出现 2 次；统计关键词 \"login\" 在 \"loginlogin\" 中出现 2 次（允许重叠，因为攻击特征可能拼接绕过）。要求用字符指针实现子串计数函数，不得调用字符串库函数，并在主函数中测试该函数的功能。\n【要求】\n1、统计 s2 所指向的字符串在 s1 所指向的字符串中出现的次数的函数原型为int SubStr_Count(char *s1, char *s2);\n2、必须用字符指针遍历字符串，不得调用 strstr、strlen 等字符串库函数；\n3、子串出现允许重叠（例如 \"aaa\" 中 \"aa\" 出现 2 次：位置1和位置2；\"a/../b/../c\" 中 \"../\" 出现 2 次）；\n4、若 s2 为空串，规定返回 0；若 s1 为空串或 s2 长度大于 s1，返回 0。",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-9-1",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-9-1.c",
+  "language": "C"
+}

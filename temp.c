@@ -1,41 +1,33 @@
 #include <stdio.h>
-int main() {
-  int a[100];
-  int n;
-  scanf("%d", &n);
-  for (int i = 0; i < n; i++) {
-    scanf("%d", &a[i]);
-  }
 
-  //////////////////////////////////////
-  for (int i = 0; i < n - 1; i++) {  //
-    for (int j = 0; j < n - i - 1; j++) {
-      if (a[j] > a[j + 1]) {
-        int t = a[j];
-        a[j] = a[j + 1];
-        a[j + 1] = t;
-      }
-    }
-  }
-
-
-
-  int max_len = 1;
-  int cur_len = 1;
-  for (int i = 1; i < n; i++) {
-    if (a[i] == a[i - 1] + 1) {  //
-      cur_len++;
-      if (cur_len > max_len) {
-        max_len = cur_len;
-      }
-    } else {
-      cur_len = 1;
-    }
-  }
-
+int main()
+{
+  FILE *fileIn  = fopen("lines.txt", "r");
+  FILE *fileOut = fopen("lengths.txt", "w");
   
-  printf("%d", max_len);
-  getchar();
-  getchar();
+  if (fileIn == NULL || fileOut == NULL) {
+    return 1;
+  }
+
+  int ch;
+  int cnt = 0;
+  while (1) {
+    ch = fgetc(fileIn);
+    if (ch == EOF) {
+      if (cnt > 0) {
+          fprintf(fileOut,"%d\n",cnt);
+      }
+      break;
+    }
+    if (ch == '\n') {
+      fprintf(fileOut,"%d\n",cnt);
+      cnt = 0;
+      continue;
+    }
+    cnt ++;
+  }
+
+  fclose(fileIn);
+  fclose(fileOut);
   return 0;
-}
+} 

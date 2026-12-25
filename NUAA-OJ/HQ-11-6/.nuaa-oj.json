@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "kind": "problem",
+  "displayId": "HQ-11-6",
+  "pid": 2070,
+  "title": "社团签到名单",
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "isFileIO": false,
+  "ioReadFileName": null,
+  "ioWriteFileName": null,
+  "samples": [
+    {
+      "input": "4\n12 25 38 50",
+      "output": "12 25 38 50"
+    }
+  ],
+  "allowedLanguages": [
+    "C"
+  ],
+  "description": "社团使用一个不带头结点的非循环单链表，按签到顺序建立成员名单。给定成员人数和各成员的签到编号，程序使用尾插法建表，并按输入顺序输出所有编号。\n下面的程序能够编译，但在部分输入下无法保留完整的签到名单。请修复程序中的错误，提交修正后的完整程序。\n供修改的错误程序\n```\n#include <stdio.h>\n#include <stdlib.h>\nstruct Node {\n    int id;\n    struct Node *next;\n};\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    struct Node *head = NULL;\n    struct Node *tail = NULL;\n    for (int i = 0; i < n; i++) {\n        int id;\n        scanf(\"%d\", &id);\n        struct Node *node = malloc(sizeof(struct Node));\n        node->id = id;\n        node->next = NULL;\n        if (head == NULL) {\n            head = tail = node;\n        } else {\n            tail->next = node;\n            tail = head;\n        }\n    }\n    int first = 1;\n    struct Node *current = head;\n    while (current != NULL) {\n        if (!first) {\n            printf(\" \");\n        }\n        printf(\"%d\", current->id);\n        first = 0;\n        current = current->next;\n    }\n    printf(\"\\n\");\n    current = head;\n    while (current != NULL) {\n        struct Node *next = current->next;\n        free(current);\n        current = next;\n    }\n    return 0;\n}\n```",
+  "codeTemplates": {},
+  "url": "https://oj.nuaa.edu.cn/problem/HQ-11-6",
+  "selectedLanguage": "C",
+  "solutionFile": "HQ-11-6.c",
+  "language": "C"
+}
